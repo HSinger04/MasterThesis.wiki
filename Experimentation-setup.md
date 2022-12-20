@@ -3,8 +3,8 @@
 * Only use skeleton data as input
 * Models to investigate: ~~Matrix Profile~~ 
 * Same hyperparameters as the ones from the papers will be chosen. Note that especially the learning rate needs to be adjust if a different batch size is used than originally.
-* What things to evaluate: Multi-class confusion matrix (and thus accuracy), inter- and intra-class distance on test classes, inference speed. 
-* Come up with a final model based on gained insights. Run ablation study on it on pre-processing techniques (Velocity, angles, Symmetry of body?), key architectural parts (e.g. Graph Network, Transformer, etc.), embedding size.
+* What metrics to track: Multi-class confusion matrix (and thus accuracy), inter- and intra-class distance on test classes, inference speed. 
+* Come up with a final model based on gained insights. Run ablation study on it on pre-processing techniques (Velocity, angles, Symmetry of body?), key architectural parts (e.g. Graph Network, Transformer, etc.), embedding size, metric loss function.
 
 # Hermann's personal notes (please ignore)
 
