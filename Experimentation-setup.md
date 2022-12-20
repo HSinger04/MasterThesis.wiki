@@ -1,4 +1,9 @@
 # For all to read
+
+* Only use skeleton data as input
+* Models to investigate: ~~Matrix Profile~~ 
+* Come up with a final model based on gained insights. Run ablation study on it on pre-processing techniques, key architectural parts (e.g. Graph Network, Transformer, etc.).
+
 # Hermann's personal notes (please ignore)
 
 Questions I have
@@ -42,6 +47,25 @@ Maybe apply pre-processing beforehand once on the whole data e.g. angles?
 clear.ml? PyCM?
 
 double-descent?
+
+• The analysis of SOTA standard action recognition models (using skeleton data as input), Matrix Profile and RWKV-RNN in the context of one-shot action recognition based on skeleton data, especially analysing / hypothesizing what aspects might (not) be helpful for one-shot action recognition with skeleton data as input, and creation, training and evaluation of a new model based on the hypotheses birthed through the analysis.
+                    ◦ As a question: How do SOTA standard action recognition models based on skeleton data, Matrix Profile and RWKV-RNN in the context of one-shot action recognition based on skeleton data fare and what aspects of the might (not) be helpful for one-shot action recognition based on skeleton data? 
+                • Unterziele
+                    ◦ Literature-Research: Herausfinden, was für Modelle ich überhaupt trainieren mag. Fokus auf Diversität
+
+                    ◦ Trainieren der Modelle
+
+                    ◦ Vergleich der Modelle (Wie genau vergleichen?)
+
+                    ◦ Aufgrund der Vergleich der Modelle und Literatur ein neues Modell entwerfen
+
+                    ◦ Trainieren
+
+                    ◦ Vergleichen mit anderen Modellen
+                • Intendierte Ergebnisse:
+
+.) Einblick, was für Aspekte von Modellen zu Erfolg bei One-Shot-Actiom-Recognition führen könnten.
+.) Wenn möglich, ein neues, kompetitives Modell in one-shot action recognition einführen
 
 (Shi et al. 2019b) and (Shi et al. 2020) introduce bone
 and motion streams of skeletal data for ensemble methods.
