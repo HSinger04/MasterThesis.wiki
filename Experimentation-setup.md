@@ -1,8 +1,8 @@
 # For all to read
 
 * Only use skeleton data as input
-* Models to experiment with: [DG-STGCN](https://paperswithcode.com/paper/dg-stgcn-dynamic-spatial-temporal-modeling), [STTFormer](https://github.com/heleiqiu/STTFormer), [HD-GCN](https://paperswithcode.com/paper/hierarchically-decomposed-graph-convolutional) ~~Matrix Profile~~ 
-* Other models to look at: TODO
+* Models to experiment with: [DG-STGCN](https://paperswithcode.com/paper/dg-stgcn-dynamic-spatial-temporal-modeling), [STTFormer](https://github.com/heleiqiu/STTFormer), [HD-GCN](https://paperswithcode.com/paper/hierarchically-decomposed-graph-convolutional), and probably also [PoseC3D](https://paperswithcode.com/paper/revisiting-skeleton-based-action-recognition) ~~Matrix Profile~~ 
+* Other models to look at: TODO https://paperswithcode.com/paper/pyskl-towards-good-practices-for-skeleton
 * Same hyperparameters as the ones from the papers will be chosen. Note that especially the learning rate needs to be adjust if a different batch size is used than originally.
 * What metrics to track: Multi-class confusion matrix (and thus accuracy), inter- and intra-class distance on test classes, inference speed. 
 * Come up with a final model based on gained insights. Run ablation study on it on pre-processing techniques (Velocity, angles, Symmetry of body?), key architectural parts (e.g. Graph Network, Transformer, etc.), embedding size, metric loss function.
