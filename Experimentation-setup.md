@@ -1,6 +1,10 @@
 # For all to read
 # Hermann's personal notes (please ignore)
 
+Questions I have
+
+* 
+
 Info on how to train models:
 
 Velocity aufschreiben (Differenz zwischen vorher und nachher)
