@@ -2,17 +2,12 @@
 
 * Only use skeleton data as input
 * Models to investigate: ~~Matrix Profile~~ 
-* Come up with a final model based on gained insights. Run ablation study on it on pre-processing techniques, key architectural parts (e.g. Graph Network, Transformer, etc.).
+* Same hyperparameters as the ones from the papers will be chosen. Note that especially the learning rate needs to be adjust if a different batch size is used than originally.
+* Come up with a final model based on gained insights. Run ablation study on it on pre-processing techniques (Velocity, angles, Symmetry of body?), key architectural parts (e.g. Graph Network, Transformer, etc.).
 
 # Hermann's personal notes (please ignore)
 
-Questions I have
-
-* 
-
-Info on how to train models:
-
-Velocity aufschreiben (Differenz zwischen vorher und nachher)
+* Models will be check-pointed every n (5? 10?) epochs.
 
 Metric losses auch ausprobieren;
 
@@ -20,29 +15,20 @@ Andere statt Kinect
 
 Seeds
 
-pre-processing (e.g. angles): Also with old models, or only with "new" model?
-
 .) Leave out time needed to converge to a certain % of accuracy after all.
 
 For classes, use mean or median as the representative (I think rather mean though).
-
-Pre-processing: Also use symmetry of body (e.g. right-arm, left-leg is symmetric to left-arm, right-leg)
 
 • data pre-processing (also during feeding)
                     ◦ Feeder is just a subclass of Pytorch Dataset. Nothing too special about it. So I can just use the custom datasets of the other’s code (just maybe I should check for compatibility of their labels etc.?)
                 • Termination condition
                 • Optimizer
                 • Maybe loss function?
-                • Learning rate scheduler (especially if I use a different batch size than in other papers)
                 • How the last layer gets replaced?
-
-Checkpointing model
 
 Look into my expose to see what things I want to change
 
 General Pytorch speed-ups: That one reddit thread, mixed precision training (or maybe something even more drastic if it exists)
-
-Maybe apply pre-processing beforehand once on the whole data e.g. angles?
 
 clear.ml? PyCM?
 
