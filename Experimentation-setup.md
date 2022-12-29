@@ -9,6 +9,8 @@
 * What metrics to track: Multi-class confusion matrix (and thus accuracy), inter- and intra-class distance on test classes, inference speed. Optionally, visualize the embeddings (e.g. t-sne)
 * Come up with a final model based on gained insights. Run ablation study on it on pre-processing techniques (Velocity, angles, Symmetry of body?), key architectural parts (e.g. Graph Network, Transformer, etc.), embedding size, metric loss function. Only try out pre-processing techniques proposed by me on the final model, on the other models, just use the ones the authors already used.
 
+# Hermann's personal notes (please ignore)
+
 ## Datasets
 
 ###
@@ -25,7 +27,7 @@ Is of form: ((3, 300, 25, 2), int) = (x, y). The y label resides in the range {0
 
 Is of form: ((3, window_size, 25, 2), int) = (x, y). The y label resides in the range {0, ..., 119}.
 
-# Hermann's personal notes (please ignore)
+## Other
 
 * Models will be check-pointed every n (5? 10?) epochs.
 
