@@ -9,6 +9,10 @@
 * What metrics to track: Multi-class confusion matrix (and thus accuracy), inter- and intra-class distance on test classes, inference speed. Optionally, visualize the embeddings (e.g. t-sne)
 * Come up with a final model based on gained insights. Run ablation study on it on pre-processing techniques (Velocity, angles, Symmetry of body?), key architectural parts (e.g. Graph Network, Transformer, etc.), embedding size, metric loss function. Only try out pre-processing techniques proposed by me on the final model, on the other models, just use the ones the authors already used.
 
+## Training detail
+
+* Set and keep track of seeds to allow for reproducibility.
+
 # Hermann's personal notes (please ignore)
 
 ## Datasets
