@@ -1,6 +1,7 @@
 ## Current TODO
 
-Train STTFormer as described under https://github.com/HSinger04/MasterThesis/wiki/Experimentation-setup#overview.
+* Figure out if one-shot test set can be used as validation set or not.
+* Train STTFormer as described under https://github.com/HSinger04/MasterThesis/wiki/Experimentation-setup#overview.
 
 ## Other TODOs
 
