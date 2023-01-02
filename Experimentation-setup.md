@@ -15,10 +15,33 @@
 
 ### Optimization
 
+#### Speed
+
+* Maybe normalize input [[2]](#2)
+* For the dataloader, set num_workes = 4 * \#GPUs and pin_memory=True [[1]](#1) [[2]](#2).
 * Use batch sizes that are multiples of 8 [[1]](#1) and are as close to max as possible [[2]](#2).
 * Set the sizes of all different architecture designs as the multiples of 8 (for FP16 of mixed precision) [[1]](#1).
-* Use mixed precision for forward pass (but not backward pass) [[1]](#1).
-* For CNNs:  torch.backends.cudnn.benchmark = True, Use channels_last memory format for 4D NCHW Tensors, Turn off bias for convolutional layers that are right before batch normalization [[1]](#1).
+* Use mixed precision for forward pass (but not backward pass) [[1]](#1) [[2]](#2).
+* For CNNs:  Use channels_last memory format for 4D NCHW Tensors, Turn off bias for convolutional layers that are right before batch normalization [[1]](#1).
+* Transferring data between GPU and CPU: Create tensors directly on the device where you need them and (Don't use)[]Instead use]: (.item(), .numpy())[.detach()], (.cpu(), .gpu())[.to(non_blocking=True) might be useful [as long as you don't have any synchronization points](https://discuss.pytorch.org/t/should-we-set-non-blocking-to-true/38234/4) after the transfer], (torch.tensor())[torch.as_tensor(), torch.from_numpy for in-place data transfer instead of copying] [[2]](#2). 
+* Turn off bias before batch norm [[2]](#2).
+* torch.no_grad() during validation [[2]](#2).
+
+##### Others
+
+* If your model architecture remains fixed and your input size stays constant, setting torch.backends.cudnn.benchmark = True might be beneficial. One caveat here is that this autotuning might become very slow if you max out the batch size as mentioned above. [[2]](#2)
+* Set gradients to None rather than 0. Might lead to undesirable side-effects though.[[2]](#2)
+* Use gradient clipping [[2]](#2).
+
+#### Memory
+
+* gradient/activation checkpointing, though that results in less speed [[2]](#2).
+* Use gradient accumulation [[2]](#2).
+
+#### For final model
+
+* Learning rate schedule [[2]](#2).
+* Optimizer [[2]](#2).
 
 ## References
 <a id="1">[1]</a> 
