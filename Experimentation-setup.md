@@ -13,6 +13,21 @@
 
 * Set and keep track of seeds to allow for reproducibility.
 
+### Optimization
+
+* Use batch sizes that are multiples of 8 [[1]](#1) and are as close to max as possible [[2]](#2).
+* Set the sizes of all different architecture designs as the multiples of 8 (for FP16 of mixed precision) [[1]](#1).
+* Use mixed precision for forward pass (but not backward pass) [[1]](#1).
+* For CNNs:  torch.backends.cudnn.benchmark = True, Use channels_last memory format for 4D NCHW Tensors, Turn off bias for convolutional layers that are right before batch normalization [[1]](#1).
+
+## References
+<a id="1">[1]</a> 
+https://towardsdatascience.com/optimize-pytorch-performance-for-speed-and-memory-efficiency-2022-84f453916ea6
+<a id="2">[2]</a> 
+https://www.reddit.com/r/MachineLearning/comments/kvs1ex/d_here_are_17_ways_of_making_pytorch_training/
+<a id="3">[3]</a> 
+https://pytorch.org/tutorials/recipes/recipes/tuning_guide.html
+
 # Hermann's personal notes (please ignore)
 
 ## Datasets
