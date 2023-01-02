@@ -19,7 +19,7 @@
 
 * For the dataloader, set num_workes = 4 * \#GPUs and pin_memory=True (won't do the latter though, as PML doesn't support this option) [[1]](#1) [[2]](#2).
 * Use batch sizes that are multiples of 8 [[1]](#1) and are as close to max as possible [[2]](#2).
-* Use mixed precision for forward pass (but not backward pass) [[1]](#1) [[2]](#2).
+* Use mixed precision for forward pass (but not backward pass) [[1]](#1) [[2]](#2). Also see https://github.com/KevinMusgrave/pytorch-metric-learning/issues/319.
 * For CNNs:  Use channels_last memory format for 4D NCHW Tensors, Turn off bias for convolutional layers that are right before batch normalization [[1]](#1).
 * Transferring data between GPU and CPU: Create tensors directly on the device where you need them and (Don't use)[]Instead use]: (.item(), .numpy())[.detach()], (.cpu(), .gpu())[.to(non_blocking=True) might be useful [as long as you don't have any synchronization points](https://discuss.pytorch.org/t/should-we-set-non-blocking-to-true/38234/4) after the transfer], (torch.tensor())[torch.as_tensor(), torch.from_numpy for in-place data transfer instead of copying] [[2]](#2). 
 * Turn off bias before batch norm [[2]](#2).
