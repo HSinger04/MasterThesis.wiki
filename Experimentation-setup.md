@@ -23,8 +23,10 @@
 ## References
 <a id="1">[1]</a> 
 https://towardsdatascience.com/optimize-pytorch-performance-for-speed-and-memory-efficiency-2022-84f453916ea6
+
 <a id="2">[2]</a> 
 https://www.reddit.com/r/MachineLearning/comments/kvs1ex/d_here_are_17_ways_of_making_pytorch_training/
+
 <a id="3">[3]</a> 
 https://pytorch.org/tutorials/recipes/recipes/tuning_guide.html
 
