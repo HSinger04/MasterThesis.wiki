@@ -17,7 +17,6 @@
 
 #### Speed
 
-* Maybe normalize input [[2]](#2)
 * For the dataloader, set num_workes = 4 * \#GPUs and pin_memory=True [[1]](#1) [[2]](#2).
 * Use batch sizes that are multiples of 8 [[1]](#1) and are as close to max as possible [[2]](#2).
 * Set the sizes of all different architecture designs as the multiples of 8 (for FP16 of mixed precision) [[1]](#1) [[3]](#3).
@@ -42,6 +41,7 @@
 
 * Learning rate schedule [[2]](#2).
 * Optimizer [[2]](#2).
+* Maybe normalize input [[2]](#2).
 
 ## References
 <a id="1">[1]</a> 
