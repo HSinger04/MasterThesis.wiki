@@ -13,6 +13,10 @@
 
 * Set and keep track of seeds to allow for reproducibility.
 
+### Validation set
+
+* Validation set --> Early Stopping --> From scratch für die Epochen
+
 ### Checkpointing
 
 * See https://pytorch.org/tutorials/recipes/recipes/amp_recipe.html#saving-resuming
