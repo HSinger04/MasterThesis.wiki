@@ -1,1 +1,1 @@
-* How often do I need to run a model? 3 runs would be sufficient, if they are pretty close to each other. 
+* How often do I need to run a model? 3 runs would be sufficient, if they are pretty close to each other; 1 time is sufficient
