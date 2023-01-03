@@ -15,7 +15,7 @@
 
 ### Validation set
 
-* Validation set --> Early Stopping --> From scratch für die Epochen
+* Validation set (take part of training as val.) --> Early Stopping --> From scratch für die Epochen
 
 ### Checkpointing
 
