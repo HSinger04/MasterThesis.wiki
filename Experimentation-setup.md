@@ -15,7 +15,7 @@
 
 ### Validation set
 
-* Validation set (take part of training as val.) --> Early Stopping --> From scratch für die Epochen
+* I will use a validation set created by taking out e.g. 10% of the classes of the training set on which I will validate the models' performance after each epoch. After going through all 50 epochs, I will choose the model with the best performance out of those epochs and then either train the model from scratch up to that epoch while also including the validation set in the training set this time or fine-tuning on the validation set on the best model.
 
 ### Checkpointing
 
