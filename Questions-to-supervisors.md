@@ -1,1 +1,2 @@
-* How often do I need to run a model? 3 runs would be sufficient, if they are pretty close to each other; 1 time is sufficient
+* 
+* How often do I need to run a model? 3 runs would be sufficient, if they are pretty close to each other; 1 time is sufficient (reason: Dataset is huge and as such due to run-time reasons and that the data is huge enough such that multiple runs aren't required.)
