@@ -2,8 +2,8 @@
 
 * Figure out if one-shot test set can be used as validation set or not.
 * Train STTFormer as described under https://github.com/HSinger04/MasterThesis/wiki/Experimentation-setup#overview.
-  * Apply best practices for optimization
-    * Use Mixed-Precision
+  * Record accuracy
+    * Feel like precision_at_1 is indeed precision and not accuracy after all.
 
 ## Other TODOs
 
