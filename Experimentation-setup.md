@@ -79,6 +79,8 @@ Is of form: ((3, 300, 25, 2), int) = (x, y). The y label resides in the range {0
 
 Is of form: ((3, window_size, 25, 2), int) = (x, y). The y label resides in the range {0, ..., 119}.
 
+Document how to create dataset, where it will land and where to put it.
+
 ## Other
 
 * Models will be check-pointed every n (5? 10?) epochs.
