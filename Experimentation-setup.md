@@ -81,6 +81,9 @@ Is of form: ((3, window_size, 25, 2), int) = (x, y). The y label resides in the 
 
 Document how to create dataset, where it will land and where to put it (extract the .npz file).
 
+valid_crop_resize: See Co-occurrence Feature Learning from Skeleton Data for Action Recognition and
+Detection with Hierarchical Aggregation
+
 ## Other
 
 * Models will be check-pointed every n (5? 10?) epochs.
