@@ -51,6 +51,10 @@
 * Maybe normalize input [[2]](#2).
 * Set the sizes of all different architecture designs as the multiples of 8 (for FP16 of mixed precision) [[1]](#1) [[3]](#3).
 
+## Testing
+
+Inference model uses L2-norm. See https://github.com/KevinMusgrave/pytorch-metric-learning/blob/691a6354be130547a8e26e170b86cf65c36cd791/src/pytorch_metric_learning/utils/inference.py#L160
+
 ## References
 <a id="1">[1]</a> 
 https://towardsdatascience.com/optimize-pytorch-performance-for-speed-and-memory-efficiency-2022-84f453916ea6
