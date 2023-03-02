@@ -59,6 +59,7 @@ Inference model uses L2-norm. See https://github.com/KevinMusgrave/pytorch-metri
 
 * Metrics recorded by [Pytorch Metric Learning](https://kevinmusgrave.github.io/pytorch-metric-learning/accuracy_calculation/#explanations-of-the-default-accuracy-metrics)
 * [Confusion Matrix](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.confusion_matrix.html) and accuracy
+* [Silhouette Score](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.silhouette_score.html#sklearn.metrics.silhouette_score)
 * Visualizaion via [UMAP](https://github.com/lmcinnes/umap)
 
 ## References
