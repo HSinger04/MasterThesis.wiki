@@ -55,6 +55,12 @@
 
 Inference model uses L2-norm. See https://github.com/KevinMusgrave/pytorch-metric-learning/blob/691a6354be130547a8e26e170b86cf65c36cd791/src/pytorch_metric_learning/utils/inference.py#L160
 
+### Metrics
+
+.) Metrics recorded by (Pytorch Metric Learning)[https://kevinmusgrave.github.io/pytorch-metric-learning/accuracy_calculation/#explanations-of-the-default-accuracy-metrics]
+.) (Confusion Matrix)[https://scikit-learn.org/stable/modules/generated/sklearn.metrics.confusion_matrix.html] 
+.) Visualizaion via (UMAP)[https://github.com/lmcinnes/umap]
+
 ## References
 <a id="1">[1]</a> 
 https://towardsdatascience.com/optimize-pytorch-performance-for-speed-and-memory-efficiency-2022-84f453916ea6
